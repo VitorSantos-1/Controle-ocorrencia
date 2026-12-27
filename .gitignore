@@ -9,6 +9,8 @@ __pycache__/
 # Dados reais / bancos locais
 *.db
 *.sqlite
+backups/
+Atalhos_Clientes_Novo_Servidor/
 *.xlsx
 *.xls
 *.xlsm

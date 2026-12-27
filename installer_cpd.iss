@@ -51,8 +51,8 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Files]
 Source: "{#MyAppExe}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "app_icon.ico"; DestDir: "{app}"; Flags: ignoreversion
-; config.json: instala so se ainda nao existir, para nao apagar a config do cliente
-Source: "config.json"; DestDir: "{app}"; Flags: onlyifdoesntexist
+; config.json: atualiza o IP do servidor MySQL ao instalar/atualizar nas lojas
+Source: "config.json"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
 Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExe}"; IconFilename: "{app}\app_icon.ico"
